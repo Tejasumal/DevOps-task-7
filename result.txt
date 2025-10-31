@@ -1,0 +1,3 @@
+Netdata Monitoring Dashboard Setup Successful! 
+Accessed at: http://localhost:19999 
+Monitored CPU, Memory, Disk, and Docker Containers 
